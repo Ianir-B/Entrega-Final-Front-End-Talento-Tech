@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - El Oído Loco</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../estilos/carrito.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="../index.html">
+            <img src="../img/oidoloco1.png" alt="Logo de El Oído Loco">
+        </a>
+
+        <nav class="navegacion">
+            <ul class="lista-navegacion">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li>
+                    <a href="carrito.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Carrito
+                    </a>
+                </li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section class="carrito">
+            <h1>Mi carrito</h1>
+
+            <div id="contenedor-carrito">
+                
+            </div>
+
+            <div class="resumen-carrito">
+                <h2>Total: $<span id="total-carrito">0</span></h2>
+                <button id="btn-finalizar">Finalizar compra</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 El Oído Loco - Todos los derechos reservados</p>
+    </footer>
+
+    <script src="../js/carrito.js"></script>
+</body>
+</html>

@@ -1,18 +1,35 @@
-# Pre-Entrega
+# El Oído Loco
 
-Tienda de Vinilos, Discos, Instrumentos, Coleccionables
+**Tienda online de productos musicales**
 
-Repositorio de Oido Loco, una tienda web responsiva dedicada a la industria musical.
-Pre-entrega Talento Tech
+El Oído Loco, una tienda web dedicada a productos musicales de vinilos, discos, instrumentos y otros productos relacionados con la música.
+
+Proyecto desarrollado como parte de la entrega final del proyecto de Talento Tech.
 
 ## Propósito
-El objetivo es ofrecer un catálogo visual e interactivo de productos musicales destacados y un formulario de contacto para consultas.
 
-## Herramientas
+El objetivo es ofrecer una experiencia de compra visual e interactiva, mediante un catálogo dinámico de productos musicales, un carrito de compras y una sección de contacto.
 
-- HTML5: Estructurado con `header`, `nav`, `main`, `section` y `footer`.
-- CSS3
-  - Flexbox: Distribución responsiva para el header, menú y la sección de productos destacados.
-  - Media Queries: Adaptabilidad para pantallas móviles y de escritorio.
-  - Google Fonts: Tipografía importada (`Bebas Neue`).
-  - Git y GitHub: Control de versiones y repositorio del proyecto.
+## Funcionalidades
+
+- Navegación entre las distintas secciones del sitio.
+- Catálogo de productos generado dinámicamente mediante JavaScript.
+- Visualización de imágenes, categorías y precios.
+- Agregado de productos al carrito.
+- Control de cantidades y cálculo de subtotales y total.
+- Eliminación de productos del carrito.
+- Persistencia de los datos mediante `localStorage`.
+- Diseño adaptable a distintos tamaños de pantalla.
+
+## Herramientas y tecnologías
+
+- **HTML5:** Estructura semántica mediante etiquetas como `header`, `nav`, `main`, `section` y `footer`.
+- **CSS3:** Estilos propios y diseño responsivo.
+- Flexbox: distribución de elementos.
+- CSS Grid: organización de las tarjetas del catálogo.
+- Media Queries: adaptación a distintos tamaños de pantalla.
+- **JavaScript:** Generación dinámica de contenido, manipulación del DOM y gestión del carrito.
+- **localStorage:** Almacenamiento de los productos del carrito.
+- **Google Fonts:** Tipografía Bebas Neue.
+- **Font Awesome:** Biblioteca de íconos.
+- **Git y GitHub:** Control y alojamiento del repositorio.
